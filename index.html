@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevDetective</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+    <link rel="manifest" href="./index.htmlassets/site.webmanifest">
+    <!--for external fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--header section-->
+    <div class="container">
+        <header class="header">
+        <h1 class="title">
+                <i class="ri-search-line"></i>Dev-Detective</h1>
+              <div class="actions">
+                <button id="reset-btn" class="icon-btn">
+                    <i class="ri-restart-line"></i>
+                </button>
+                <button id="theme-btn" class="icon-btn">
+                    <i class="ri-moon-line"></i>
+                </button>
+              </div>
+        </header>
+                <main>
+                    <div id="app">
+                        <div class="searchbar-container active">
+                            <input type="search" name="user-input" id="input" placeholder="Enter a github username..." required>
+                            <div class="error">
+                                <p id="no-results"> no search results</p>
+                            </div>
+                            <button id="search-btn">Search</button>
+                        </div>    
+                        <div id="loading" class="hidden">Loading...</div>
+                        <div class="profile-container">
+                            <div class="profile-content">
+                            <div class="profile-header">
+                                <div class="avatar-wrapper">
+                                    <img id="avatar" src="./assets/avatar-placeholder.png" alt="user avatar">
+                                    <span class="avatar-text">User</span>
+                                </div>
+                                <div id="repos-container"></div>
+                                <div class="profile-info-wrapper">
+                                        <div class="profile-name">
+                                        <h2 id="name"></h2>
+                                        <a href="#" target="_blank" id="user"></a>
+                                        </div>
+                                        <p id="date"></p>
+                                </div>
+                            </div>
+                            <p id="bio"></p>
+                            <div class="profile-sats-wrapper">
+                                <div class="profile-stat">
+                                    <p class="stat-title">Repos</p>
+                                    <p id="repos" class="stats-value"></p>
+                                </div>
+                            <div class="profile-stat">
+                                <p class="stat-title">Followers</p>
+                                <p id="followers" class="stats-value"></p> 
+                                </div>
+                            <div class="profile-stat">
+                                <p class="stat-title">Following</p>
+                                <p id="following" class="stats-value"></p>
+                            </div>
+                            </div>
+                            <div class="profile-bottom-wrapper">
+                                <div class="profile-info">
+                                    <div class="bottom-icons">
+                                        <img id="location-icon" src="./assets/location.png" alt="Location Icon">
+                                        <p id="location"></p>
+                                    </div>
+                                    <div class="profile-info">
+                                        <div class="bottom-icons">
+                                            <img id="website-icon" src="./assets/website.png" alt="Website Icon">
+                                            <a href="#" target="_blank" id="page"></a>
+                                        </div>
+                                    </div>
+                                    <div class="profile-info">
+                                        <div class="bottom-icons">
+                                            <img id="twitter-icon" src="./assets/twitter.png" alt="Twitter Icon">
+                                            <a href="#" target="_blank" id="twitter"></a>
+                                        </div>
+                                        <div class="profile-info">
+                                            <div class="bottom-icons">
+                                                <img id="company-icon" src="./assets/company.png" alt="Company Icon">
+                                                <p id="company"></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </main>
+                    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
